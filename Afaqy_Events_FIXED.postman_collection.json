@@ -1,0 +1,183 @@
+{
+  "info": {
+    "_postman_id": "fe49a5f5-2237-466e-a811-9e0c1c5fc96c",
+    "name": "Afaqy - Events API (from docs)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Events",
+      "item": [
+        {
+          "name": "Events - Create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{afaqy_jwt_token}}"
+              }
+            ],
+            "url": {
+              "protocol": "{{afaqy_protocol}}",
+              "host": [
+                "{{afaqy_host}}"
+              ],
+              "path": [
+                "events"
+              ],
+              "raw": "{{afaqy_protocol}}://{{afaqy_host}}/events"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Test Event\",\n  \"description\": \"Created from Postman\",\n  \"start_date\": \"2026-01-01 10:00:00\",\n  \"end_date\": \"2026-01-01 11:00:00\",\n  \"location\": \"Riyadh\",\n  \"metadata\": {}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Events - List",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{afaqy_jwt_token}}"
+              }
+            ],
+            "url": {
+              "protocol": "{{afaqy_protocol}}",
+              "host": [
+                "{{afaqy_host}}"
+              ],
+              "path": [
+                "events"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "20"
+                }
+              ],
+              "raw": "{{afaqy_protocol}}://{{afaqy_host}}/events?page=1&limit=20"
+            }
+          }
+        },
+        {
+          "name": "Events - View",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{afaqy_jwt_token}}"
+              }
+            ],
+            "url": {
+              "protocol": "{{afaqy_protocol}}",
+              "host": [
+                "{{afaqy_host}}"
+              ],
+              "path": [
+                "events",
+                "{{event_id}}"
+              ],
+              "raw": "{{afaqy_protocol}}://{{afaqy_host}}/events/{{event_id}}"
+            }
+          }
+        },
+        {
+          "name": "Events - Update",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{afaqy_jwt_token}}"
+              }
+            ],
+            "url": {
+              "protocol": "{{afaqy_protocol}}",
+              "host": [
+                "{{afaqy_host}}"
+              ],
+              "path": [
+                "events",
+                "{{event_id}}"
+              ],
+              "raw": "{{afaqy_protocol}}://{{afaqy_host}}/events/{{event_id}}"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Updated Event\",\n  \"description\": \"Updated from Postman\",\n  \"start_date\": \"2026-01-01 10:00:00\",\n  \"end_date\": \"2026-01-01 11:00:00\",\n  \"location\": \"Riyadh\",\n  \"metadata\": {}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Events - Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{afaqy_jwt_token}}"
+              }
+            ],
+            "url": {
+              "protocol": "{{afaqy_protocol}}",
+              "host": [
+                "{{afaqy_host}}"
+              ],
+              "path": [
+                "events",
+                "{{event_id}}"
+              ],
+              "raw": "{{afaqy_protocol}}://{{afaqy_host}}/events/{{event_id}}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
