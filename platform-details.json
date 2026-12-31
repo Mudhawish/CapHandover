@@ -1,0 +1,1221 @@
+{
+  "time": "2026-02-19T07:53:40.136Z",
+  "tenantId": "t2106535753",
+  "tenantSelfLink": "https://t2106535753.eu-latest.cumulocity.com/currentTenant",
+  "tenantDomainName": "aramdigi.eu-latest.cumulocity.com",
+  "url": "https://aramdigi.eu-latest.cumulocity.com/apps/devicemanagement/index.html#/home",
+  "userId": "mudhawi.alshiha@capgemini.com",
+  "userPermissions": {
+    "user": [
+      "ROLE_USER_MANAGEMENT_OWN_READ",
+      "ROLE_USER_MANAGEMENT_OWN_ADMIN"
+    ],
+    "groups": [
+      {
+        "id": 1,
+        "name": "business",
+        "permissions": [
+          "ROLE_ALARM_ADMIN",
+          "ROLE_ALARM_READ",
+          "ROLE_AUDIT_ADMIN",
+          "ROLE_AUDIT_READ",
+          "ROLE_DEVICE_CONTROL_ADMIN",
+          "ROLE_DEVICE_CONTROL_READ",
+          "ROLE_EVENT_ADMIN",
+          "ROLE_EVENT_READ",
+          "ROLE_IDENTITY_ADMIN",
+          "ROLE_IDENTITY_READ",
+          "ROLE_INVENTORY_ADMIN",
+          "ROLE_INVENTORY_READ",
+          "ROLE_MEASUREMENT_ADMIN",
+          "ROLE_MEASUREMENT_READ",
+          "ROLE_USER_MANAGEMENT_OWN_ADMIN",
+          "ROLE_USER_MANAGEMENT_OWN_READ",
+          "ROLE_RETENTION_RULE_READ",
+          "ROLE_BULK_OPERATION_READ",
+          "ROLE_DATA_BROKER_READ"
+        ]
+      }
+    ]
+  },
+  "applicationId": "1",
+  "applicationKey": "devicemanagement-application-key",
+  "versions": {
+    "WebSDK": [
+      {
+        "label": "Application",
+        "version": "1023.47.0",
+        "type": "WebSDK"
+      },
+      {
+        "label": "@c8y/ng1-modules",
+        "version": "1023.47.0",
+        "type": "WebSDK"
+      },
+      {
+        "label": "@c8y/ngx-components",
+        "version": "1023.47.0",
+        "type": "WebSDK"
+      }
+    ],
+    "SYSTEM": [
+      {
+        "label": "Backend",
+        "version": "2026.37.0",
+        "type": "SYSTEM"
+      }
+    ],
+    "INSTALLED_MF_PLUGINS": [
+      {
+        "label": "devicemanagement => alarmListWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "alarmListWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => applicationsWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "applicationsWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => assetNotesWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "assetNotesWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => criticalAlarmsWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "criticalAlarmsWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => dataPointsTableWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "dataPointsTableWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => datapointGraphWidgetproviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "datapointGraphWidgetproviders"
+        }
+      },
+      {
+        "label": "devicemanagement => deviceControlMessageWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "deviceControlMessageWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => deviceManagementWelcomeWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "deviceManagementWelcomeWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => eventListWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "eventListWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => helpAndServiceWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "helpAndServiceWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => htmlWidgetAIChatProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "htmlWidgetAIChatProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => htmlWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "htmlWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => imageWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "imageWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => infoGaugeWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "infoGaugeWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => kpiWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "kpiWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => linearGaugeWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "linearGaugeWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => mapWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "mapWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => markdownWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "markdownWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => pieChartWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "pieChartWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => quickLinksWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "quickLinksWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => radialGaugeWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "radialGaugeWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => recentAlarmsWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "recentAlarmsWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => siloWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "siloWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => threeDRotationWidgetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "threeDRotationWidgetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => ReplaceDeviceModule",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "ReplaceDeviceModule"
+        }
+      },
+      {
+        "label": "devicemanagement => ServicesModule",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "ServicesModule"
+        }
+      },
+      {
+        "label": "devicemanagement => remoteAccessConfigurationListProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "remoteAccessConfigurationListProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => remoteAccessVNCProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "remoteAccessVNCProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => remoteAccessSSHProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "remoteAccessSSHProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => remoteAccessTelnetProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "remoteAccessTelnetProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => remoteAccessPassthroughProviders",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "remoteAccessPassthroughProviders"
+        }
+      },
+      {
+        "label": "devicemanagement => dataExplorerMeasurementsFeature",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "dataExplorerMeasurementsFeature"
+        }
+      },
+      {
+        "label": "devicemanagement => dashboardManagerFeatureProvider",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "dashboardManagerFeatureProvider"
+        }
+      },
+      {
+        "label": "devicemanagement => addDeviceContextDashboardFeatureProvider",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "addDeviceContextDashboardFeatureProvider"
+        }
+      },
+      {
+        "label": "devicemanagement => viewDeviceContextDashboardFeatureProvider",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "viewDeviceContextDashboardFeatureProvider"
+        }
+      },
+      {
+        "label": "devicemanagement => SensorPhoneModule",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "devicemanagement",
+          "contextPath": "devicemanagement",
+          "module": "SensorPhoneModule"
+        }
+      },
+      {
+        "label": "smart-rules => AnalyticsInstanceModule",
+        "version": "1023-stable",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "smart-rules@1023-stable",
+          "contextPath": "smart-rules",
+          "module": "AnalyticsInstanceModule"
+        }
+      },
+      {
+        "label": "c8y-asm-ui => AdvancedSoftwareModule",
+        "version": "latest",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "c8y-asm-ui@latest",
+          "contextPath": "c8y-asm-ui",
+          "module": "AdvancedSoftwareModule"
+        }
+      },
+      {
+        "label": "device-parameters-ui-plugin => deviceParametersFeatureProvider",
+        "version": "1023-stable",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "device-parameters-ui-plugin@1023-stable",
+          "contextPath": "device-parameters-ui-plugin",
+          "module": "deviceParametersFeatureProvider"
+        }
+      },
+      {
+        "label": "lwm2m-ui-plugin => Lwm2mModuleWrapper",
+        "version": "1023-stable",
+        "type": "INSTALLED_MF_PLUGINS",
+        "custom": {
+          "key": "lwm2m-ui-plugin@1023-stable",
+          "contextPath": "lwm2m-ui-plugin",
+          "module": "Lwm2mModuleWrapper"
+        }
+      }
+    ],
+    "CURRENT_APPLICATION": [
+      {
+        "label": "devicemanagement",
+        "version": "1023.47.0",
+        "type": "CURRENT_APPLICATION",
+        "custom": {
+          "owner": {
+            "self": "https://t2106535753.eu-latest.cumulocity.com/tenant/tenants/management",
+            "tenant": {
+              "id": "management"
+            }
+          },
+          "manifest": {
+            "globalTitle": "Cumulocity",
+            "dynamicOptionsUrl": true,
+            "upgrade": true,
+            "author": "Cumulocity GmbH",
+            "importMap": {
+              "angular": "imports/@c8y/html-repo/angular/angular.js",
+              "lit": "imports/@c8y/html-repo/lit/lit.js",
+              "echarts": "imports/@c8y/html-repo/echarts/echarts.js",
+              "fetch": "imports/@c8y/html-repo/fetch/fetch.js",
+              "styles": "imports/@c8y/html-repo/styles/styles.js",
+              "leaflet": "imports/@c8y/html-repo/leaflet/leaflet.js"
+            },
+            "exports": [
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/alarms/alarm-list",
+                "module": "alarmListWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Alarm list",
+                "description": "Alarm list widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/applications",
+                "module": "applicationsWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Applications",
+                "description": "Applications widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/asset-notes",
+                "module": "assetNotesWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Asset notes",
+                "description": "Asset notes widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/alarms/all-critical-alarms",
+                "module": "criticalAlarmsWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: All critical alarms",
+                "description": "All critical alarms widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/datapoints-table",
+                "module": "dataPointsTableWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Data Points Table",
+                "description": "Data Points Table widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/datapoints-graph",
+                "module": "datapointGraphWidgetproviders",
+                "scope": "self",
+                "name": "Widgets: Data points graph",
+                "description": "Data points graph widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/device-control-message",
+                "module": "deviceControlMessageWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Message sending",
+                "description": "Message sending widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/device-management-welcome",
+                "module": "deviceManagementWelcomeWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Welcome to Device Management",
+                "description": "Welcome to Device Management widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/event-list",
+                "module": "eventListWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Event list",
+                "description": "Event list widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/help-and-service",
+                "module": "helpAndServiceWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Help and service",
+                "description": "Help and service widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/html-widget-ai-config",
+                "module": "htmlWidgetAIChatProviders",
+                "scope": "self",
+                "name": "Widgets: HTML Widget AI Code Assistant",
+                "description": "Adds AI Code Assistant capabilities to the HTML Widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/html-widget",
+                "module": "htmlWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: HTML Widget",
+                "description": "Allows to set custom HTML on a dashboard"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/image",
+                "module": "imageWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Image",
+                "description": "Image widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/info-gauge",
+                "module": "infoGaugeWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Info gauge",
+                "description": "Info gauge widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/kpi",
+                "module": "kpiWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: KPI widget",
+                "description": "KPI widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/linear-gauge",
+                "module": "linearGaugeWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Linear Gauge",
+                "description": "Linear Gauge widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/map",
+                "module": "mapWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Map",
+                "description": "Map widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/markdown",
+                "module": "markdownWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Markdown",
+                "description": "Markdown widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/pie-chart",
+                "module": "pieChartWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Pie Chart widget",
+                "description": "Pie Chart widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/quick-links",
+                "module": "quickLinksWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Quick Links",
+                "description": "Quick Links widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/radial-gauge",
+                "module": "radialGaugeWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Radial Gauge widget",
+                "description": "Radial gauge widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/alarms/recent-alarms",
+                "module": "recentAlarmsWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Recent alarms",
+                "description": "Recent alarms widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/silo",
+                "module": "siloWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Silo",
+                "description": "Silo widget"
+              },
+              {
+                "path": "@c8y/ngx-components/widgets/definitions/three-d-rotation",
+                "module": "threeDRotationWidgetProviders",
+                "scope": "self",
+                "name": "Widgets: Rotation",
+                "description": "Rotation widget"
+              },
+              {
+                "path": "@c8y/ngx-components/replace-device",
+                "module": "ReplaceDeviceModule",
+                "scope": "self",
+                "name": "Replace device plugin",
+                "description": "Replace device plugin for enabling the action of replacing a physical device with another one."
+              },
+              {
+                "path": "@c8y/ngx-components/services",
+                "module": "ServicesModule",
+                "scope": "self",
+                "name": "Services plugin",
+                "description": "The Services plugin provides a device tab that lists all services running on a device with their status, name, type and date of the last update."
+              },
+              {
+                "path": "@c8y/ngx-components/remote-access/configurations",
+                "module": "remoteAccessConfigurationListProviders",
+                "scope": "self",
+                "name": "Remote access: Configuration list",
+                "description": "Allows to configure remote access on devices and to initiate the remote access connections."
+              },
+              {
+                "path": "@c8y/ngx-components/remote-access/vnc",
+                "module": "remoteAccessVNCProviders",
+                "scope": "self",
+                "name": "Remote access: VNC protocol support",
+                "description": "Adds VNC protocol support to the remote access feature."
+              },
+              {
+                "path": "@c8y/ngx-components/remote-access/ssh",
+                "module": "remoteAccessSSHProviders",
+                "scope": "self",
+                "name": "Remote access: SSH protocol support",
+                "description": "Adds SSH protocol support to the remote access feature."
+              },
+              {
+                "path": "@c8y/ngx-components/remote-access/telnet",
+                "module": "remoteAccessTelnetProviders",
+                "scope": "self",
+                "name": "Remote access: Telnet protocol support",
+                "description": "Adds Telnet protocol support to the remote access feature."
+              },
+              {
+                "path": "@c8y/ngx-components/remote-access/passthrough",
+                "module": "remoteAccessPassthroughProviders",
+                "scope": "self",
+                "name": "Remote access: Passthrough protocol support",
+                "description": "Adds passthrough support to the remote access feature."
+              },
+              {
+                "path": "@c8y/ngx-components/datapoint-explorer/devicemanagement",
+                "module": "dataExplorerMeasurementsFeature",
+                "scope": "self",
+                "name": "Data point explorer",
+                "description": "Enables visualization of data points"
+              },
+              {
+                "path": "@c8y/ngx-components/dashboard-manager/devicemanagement",
+                "module": "dashboardManagerFeatureProvider",
+                "scope": "self",
+                "name": "Dashboard manager",
+                "description": "Adds Dashboard manager as Management feature and allows to manage type dashboards."
+              },
+              {
+                "path": "@c8y/ngx-components/context-dashboard/devicemanagement",
+                "module": "addDeviceContextDashboardFeatureProvider",
+                "scope": "self",
+                "name": "Dashboards: Add device dashboards",
+                "description": "Allows to add dashboards on device level."
+              },
+              {
+                "path": "@c8y/ngx-components/context-dashboard/devicemanagement",
+                "module": "viewDeviceContextDashboardFeatureProvider",
+                "scope": "self",
+                "name": "Dashboards: View device dashboards",
+                "description": "Allows to view dashboards on device level."
+              },
+              {
+                "path": "@c8y/ngx-components/sensor-phone",
+                "module": "SensorPhoneModule",
+                "scope": "self",
+                "name": "Sensor phone",
+                "description": "Dialogs to connect smartphone to platform."
+              }
+            ],
+            "rightDrawer": true,
+            "description": "The Device Management application provides functionalities for managing and monitoring devices and enables you to control and troubleshoot devices remotely.",
+            "contextHelp": true,
+            "version": "1023.47.0",
+            "sensorPhone": true,
+            "contentSecurityPolicy": "base-uri 'none'; default-src 'self' 'unsafe-inline' http: https: ws: wss:; connect-src 'self' http: https: ws: wss:;  script-src 'self' *.bugherd.com *.twitter.com *.twimg.com *.aptrinsic.com 'unsafe-inline' 'unsafe-eval' data: blob:; style-src * 'unsafe-inline' blob:; img-src * data: blob:; font-src * data:; frame-src *; worker-src 'self' blob:;",
+            "agents": {},
+            "license": "Apache-2.0",
+            "webSdkVersion": "1023.47.0",
+            "sensorAppOneLink": "http://onelink.to/pca6qe",
+            "remotes": {
+              "smart-rules@1023-stable": [
+                "AnalyticsInstanceModule"
+              ],
+              "c8y-asm-ui@latest": [
+                "AdvancedSoftwareModule"
+              ],
+              "device-parameters-ui-plugin@1023-stable": [
+                "deviceParametersFeatureProvider"
+              ],
+              "lwm2m-ui-plugin@1023-stable": [
+                "Lwm2mModuleWrapper"
+              ]
+            },
+            "breadcrumbs": false
+          },
+          "contextPath": "devicemanagement",
+          "availability": "MARKET",
+          "type": "HOSTED",
+          "resourcesUrl": "/",
+          "activeVersionId": "722134156308",
+          "name": "devicemanagement",
+          "self": "https://t2106535753.eu-latest.cumulocity.com/application/applications/1",
+          "id": "1",
+          "key": "devicemanagement-application-key",
+          "globalTitle": "Cumulocity",
+          "legacy": false,
+          "dynamicOptionsUrl": true,
+          "upgrade": true,
+          "keywords": [],
+          "author": "Cumulocity GmbH",
+          "exports": [
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/alarms/alarm-list",
+              "module": "alarmListWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Alarm list",
+              "description": "Alarm list widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/applications",
+              "module": "applicationsWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Applications",
+              "description": "Applications widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/asset-notes",
+              "module": "assetNotesWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Asset notes",
+              "description": "Asset notes widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/alarms/all-critical-alarms",
+              "module": "criticalAlarmsWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: All critical alarms",
+              "description": "All critical alarms widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/datapoints-table",
+              "module": "dataPointsTableWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Data Points Table",
+              "description": "Data Points Table widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/datapoints-graph",
+              "module": "datapointGraphWidgetproviders",
+              "scope": "self",
+              "name": "Widgets: Data points graph",
+              "description": "Data points graph widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/device-control-message",
+              "module": "deviceControlMessageWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Message sending",
+              "description": "Message sending widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/device-management-welcome",
+              "module": "deviceManagementWelcomeWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Welcome to Device Management",
+              "description": "Welcome to Device Management widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/event-list",
+              "module": "eventListWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Event list",
+              "description": "Event list widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/help-and-service",
+              "module": "helpAndServiceWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Help and service",
+              "description": "Help and service widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/html-widget-ai-config",
+              "module": "htmlWidgetAIChatProviders",
+              "scope": "self",
+              "name": "Widgets: HTML Widget AI Code Assistant",
+              "description": "Adds AI Code Assistant capabilities to the HTML Widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/html-widget",
+              "module": "htmlWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: HTML Widget",
+              "description": "Allows to set custom HTML on a dashboard"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/image",
+              "module": "imageWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Image",
+              "description": "Image widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/info-gauge",
+              "module": "infoGaugeWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Info gauge",
+              "description": "Info gauge widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/kpi",
+              "module": "kpiWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: KPI widget",
+              "description": "KPI widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/linear-gauge",
+              "module": "linearGaugeWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Linear Gauge",
+              "description": "Linear Gauge widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/map",
+              "module": "mapWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Map",
+              "description": "Map widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/markdown",
+              "module": "markdownWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Markdown",
+              "description": "Markdown widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/pie-chart",
+              "module": "pieChartWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Pie Chart widget",
+              "description": "Pie Chart widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/quick-links",
+              "module": "quickLinksWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Quick Links",
+              "description": "Quick Links widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/radial-gauge",
+              "module": "radialGaugeWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Radial Gauge widget",
+              "description": "Radial gauge widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/alarms/recent-alarms",
+              "module": "recentAlarmsWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Recent alarms",
+              "description": "Recent alarms widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/silo",
+              "module": "siloWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Silo",
+              "description": "Silo widget"
+            },
+            {
+              "path": "@c8y/ngx-components/widgets/definitions/three-d-rotation",
+              "module": "threeDRotationWidgetProviders",
+              "scope": "self",
+              "name": "Widgets: Rotation",
+              "description": "Rotation widget"
+            },
+            {
+              "path": "@c8y/ngx-components/replace-device",
+              "module": "ReplaceDeviceModule",
+              "scope": "self",
+              "name": "Replace device plugin",
+              "description": "Replace device plugin for enabling the action of replacing a physical device with another one."
+            },
+            {
+              "path": "@c8y/ngx-components/services",
+              "module": "ServicesModule",
+              "scope": "self",
+              "name": "Services plugin",
+              "description": "The Services plugin provides a device tab that lists all services running on a device with their status, name, type and date of the last update."
+            },
+            {
+              "path": "@c8y/ngx-components/remote-access/configurations",
+              "module": "remoteAccessConfigurationListProviders",
+              "scope": "self",
+              "name": "Remote access: Configuration list",
+              "description": "Allows to configure remote access on devices and to initiate the remote access connections."
+            },
+            {
+              "path": "@c8y/ngx-components/remote-access/vnc",
+              "module": "remoteAccessVNCProviders",
+              "scope": "self",
+              "name": "Remote access: VNC protocol support",
+              "description": "Adds VNC protocol support to the remote access feature."
+            },
+            {
+              "path": "@c8y/ngx-components/remote-access/ssh",
+              "module": "remoteAccessSSHProviders",
+              "scope": "self",
+              "name": "Remote access: SSH protocol support",
+              "description": "Adds SSH protocol support to the remote access feature."
+            },
+            {
+              "path": "@c8y/ngx-components/remote-access/telnet",
+              "module": "remoteAccessTelnetProviders",
+              "scope": "self",
+              "name": "Remote access: Telnet protocol support",
+              "description": "Adds Telnet protocol support to the remote access feature."
+            },
+            {
+              "path": "@c8y/ngx-components/remote-access/passthrough",
+              "module": "remoteAccessPassthroughProviders",
+              "scope": "self",
+              "name": "Remote access: Passthrough protocol support",
+              "description": "Adds passthrough support to the remote access feature."
+            },
+            {
+              "path": "@c8y/ngx-components/datapoint-explorer/devicemanagement",
+              "module": "dataExplorerMeasurementsFeature",
+              "scope": "self",
+              "name": "Data point explorer",
+              "description": "Enables visualization of data points"
+            },
+            {
+              "path": "@c8y/ngx-components/dashboard-manager/devicemanagement",
+              "module": "dashboardManagerFeatureProvider",
+              "scope": "self",
+              "name": "Dashboard manager",
+              "description": "Adds Dashboard manager as Management feature and allows to manage type dashboards."
+            },
+            {
+              "path": "@c8y/ngx-components/context-dashboard/devicemanagement",
+              "module": "addDeviceContextDashboardFeatureProvider",
+              "scope": "self",
+              "name": "Dashboards: Add device dashboards",
+              "description": "Allows to add dashboards on device level."
+            },
+            {
+              "path": "@c8y/ngx-components/context-dashboard/devicemanagement",
+              "module": "viewDeviceContextDashboardFeatureProvider",
+              "scope": "self",
+              "name": "Dashboards: View device dashboards",
+              "description": "Allows to view dashboards on device level."
+            },
+            {
+              "path": "@c8y/ngx-components/sensor-phone",
+              "module": "SensorPhoneModule",
+              "scope": "self",
+              "name": "Sensor phone",
+              "description": "Dialogs to connect smartphone to platform."
+            }
+          ],
+          "importMap": {
+            "angular": "imports/@c8y/html-repo/angular/angular.js",
+            "lit": "imports/@c8y/html-repo/lit/lit.js",
+            "echarts": "imports/@c8y/html-repo/echarts/echarts.js",
+            "fetch": "imports/@c8y/html-repo/fetch/fetch.js",
+            "styles": "imports/@c8y/html-repo/styles/styles.js",
+            "leaflet": "imports/@c8y/html-repo/leaflet/leaflet.js"
+          },
+          "rightDrawer": true,
+          "description": "The Device Management application provides functionalities for managing and monitoring devices and enables you to control and troubleshoot devices remotely.",
+          "contextHelp": true,
+          "contentSecurityPolicy": "base-uri 'none'; default-src 'self' 'unsafe-inline' http: https: ws: wss:; connect-src 'self' http: https: ws: wss:;  script-src 'self' *.bugherd.com *.twitter.com *.twimg.com *.aptrinsic.com 'unsafe-inline' 'unsafe-eval' data: blob:; style-src * 'unsafe-inline' blob:; img-src * data: blob:; font-src * data:; frame-src *; worker-src 'self' blob:;",
+          "sensorPhone": true,
+          "agents": {},
+          "license": "Apache-2.0",
+          "webSdkVersion": "1023.47.0",
+          "sensorAppOneLink": "http://onelink.to/pca6qe",
+          "remotes": {
+            "smart-rules@1023-stable": [
+              "AnalyticsInstanceModule"
+            ],
+            "c8y-asm-ui@latest": [
+              "AdvancedSoftwareModule"
+            ],
+            "device-parameters-ui-plugin@1023-stable": [
+              "deviceParametersFeatureProvider"
+            ],
+            "lwm2m-ui-plugin@1023-stable": [
+              "Lwm2mModuleWrapper"
+            ]
+          },
+          "config": {
+            "excludedRemotes": {
+              "devicemanagement": [
+                "LWM2Module"
+              ]
+            }
+          },
+          "breadcrumbs": false
+        }
+      }
+    ],
+    "MICROSERVICE": [
+      {
+        "label": "sms-gateway",
+        "version": "3.0.1",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "dtm",
+        "version": "1024.0.0",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "smartrule",
+        "version": "2026.37.0",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "connectivity-agent",
+        "version": "4.0.1",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "device-simulator",
+        "version": "3.0.1",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "opcua-mgmt-service",
+        "version": "1023.1.1",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "cloud-remote-access",
+        "version": "3.0.1",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "report-agent",
+        "version": "2026.37.0",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "advanced-software-mgmt",
+        "version": "3.0.5",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "apama-ctrl-smartrulesmt",
+        "version": "27.41.0",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "apama-subscription-mgr",
+        "version": "27.41.0",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity GmbH"
+          }
+        }
+      },
+      {
+        "label": "device-statistics-week",
+        "version": "1.2.2",
+        "type": "MICROSERVICE",
+        "custom": {
+          "owner": "management",
+          "provider": {
+            "name": "Cumulocity"
+          }
+        }
+      }
+    ]
+  }
+}
