@@ -1,0 +1,4 @@
+"ID;""TYPE"";""NAME"";""ICCID"";""IDTYPE"";""PATH"";""SHELL"";""AUTH_TYPE"";""CREDENTIALS""
+
+device_test_1;""c8y_Device"";""Test Device 1"";"""";""externalId"";"""";"""";""BASIC"";""password123""
+ "
