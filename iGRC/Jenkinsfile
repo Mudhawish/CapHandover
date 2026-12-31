@@ -1,0 +1,128 @@
+// iGRC partial source snapshot. Qamar must confirm the shared library,
+// pod template, scan stream, credential ID and agent tooling before execution.
+// This initial pipeline scans source and builds without publishing or deployment.
+// Tests remain deferred until CI test selection and dependencies are agreed.
+@Library('my-shared-library') _
+
+pipeline {
+    agent {
+        kubernetes {
+            label 'jenkins-connectivity-agent'
+            defaultContainer 'jnlp'
+        }
+    }
+
+    options {
+        timeout(time: 120, unit: 'MINUTES')
+        buildDiscarder(logRotator(numToKeepStr: '20'))
+        disableConcurrentBuilds()
+    }
+
+    environment {
+        // Inherited platform settings. Confirm applicability with Qamar.
+        STREAM = 'adc-connectivity'
+        BLACKDUCK_URL = 'https://blackduck.ad.aramcodigital.com'
+        DETECT_PROJECT_GROUP = 'Connectivity'
+        DETECT_PROJECT_NAME = 'ai-iot-pf-igrc'
+        DETECT_PROJECT_VERSION = '0.1.0'
+        TEST_PYTHON = 'python3.12'
+    }
+
+    stages {
+        stage('Validate Repository Layout') {
+            steps {
+                sh '''
+                    set -eu
+                    cd "$WORKSPACE"
+                    for file in Jenkinsfile .dockerignore pyproject.toml \
+                        infra/Dockerfile infra/download_docling_models.py \
+                        src/igrc_ai/pilot/api.py src/igrc_ai/tools/methodology_tools.py \
+                        frontend/package.json frontend/package-lock.json README.md
+                    do
+                        test -f "$file" || { echo "Missing required file: $file"; exit 2; }
+                    done
+                    test -d tests
+                    if [ -e src/igrc_ai/tools/data/siri_methodology.json ]; then
+                        echo 'Methodology file must remain excluded pending approval.'
+                        exit 2
+                    fi
+                    grep -Fxq 'src/igrc_ai/tools/data/siri_methodology.json' .dockerignore
+                    mkdir -p reports
+                    git rev-parse HEAD > reports/source-commit.txt
+                    printf '%s\n' \
+                        'Unit tests: NOT RUN; CI test selection pending.' \
+                        'API and inference tests: NOT RUN.' \
+                        'Image vulnerability scan: NOT RUN by this Jenkinsfile.' \
+                        'Publication and deployment: NOT RUN.' \
+                        'Methodology-dependent assessment flows require the excluded file.' \
+                        > reports/validation-status.txt
+                    cat reports/validation-status.txt
+                '''
+            }
+        }
+
+        stage('Coverity Scan') {
+            steps {
+                // Platform shared-library helper inherited from Overhead Lines.
+                coverityScanPythonNodejs([STREAM: env.STREAM])
+            }
+        }
+
+        stage('Black Duck SCA Scan') {
+            steps {
+                container('blackduck-agent') {
+                    withCredentials([string(credentialsId: 'blackduck_secret_01', variable: 'BD_TOKEN')]) {
+                        sh '''
+                            set -eu
+                            set +x
+                            cd "$WORKSPACE"
+                            "$TEST_PYTHON" -c 'import sys; assert sys.version_info[:2] == (3, 12)'
+                            "$TEST_PYTHON" -m venv .ci-sca-venv
+                            .ci-sca-venv/bin/python -m pip install .
+                            export PATH="$WORKSPACE/.ci-sca-venv/bin:$PATH"
+                            java -jar /home/jenkins/detect.jar \
+                                --blackduck.api.token="$BD_TOKEN" \
+                                --blackduck.url="$BLACKDUCK_URL" \
+                                --detect.project.group.name="$DETECT_PROJECT_GROUP" \
+                                --detect.project.name="$DETECT_PROJECT_NAME" \
+                                --detect.project.version.name="$DETECT_PROJECT_VERSION" \
+                                --detect.source.path="$WORKSPACE" \
+                                --detect.pip.project.name=igrc-ai \
+                                --detect.excluded.directories=.git,.ci-sca-venv \
+                                --detect.accuracy.required=NONE
+                        '''
+                    }
+                }
+            }
+        }
+
+        stage('Build Container Image') {
+            steps {
+                container('kaniko') {
+                    sh '''#!/busybox/sh
+                        set -eu
+                        /kaniko/executor \
+                            --context "$WORKSPACE" \
+                            --dockerfile "$WORKSPACE/infra/Dockerfile" \
+                            --no-push \
+                            --no-push-cache \
+                            --digest-file "$WORKSPACE/reports/image-digest.txt" \
+                            --verbosity=info
+                    '''
+                }
+            }
+        }
+    }
+
+    post {
+        always {
+            archiveArtifacts artifacts: 'reports/source-commit.txt,reports/validation-status.txt,reports/image-digest.txt', allowEmptyArchive: true
+        }
+        success {
+            echo 'Configured source scans and container build completed. See reports/validation-status.txt for deferred checks. Scan completion requires Security review as applicable.'
+        }
+        failure {
+            echo 'Pipeline failed. Review the first failing stage and its logs.'
+        }
+    }
+}
