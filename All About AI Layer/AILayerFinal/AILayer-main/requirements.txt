@@ -1,0 +1,36 @@
+# Core agent framework
+langgraph>=0.2
+langchain>=0.3
+langchain-openai>=0.2
+
+# LLM / Embeddings
+openai>=1.40
+
+# Vector store
+qdrant-client>=1.10
+
+# Reranker
+cohere>=5.0
+
+# Databases
+psycopg[binary]>=3.1          # PostgreSQL async driver
+redis>=5.0
+
+# Data lake (optional, heavy — install separately for data lake agent)
+# pyspark>=3.5
+# delta-spark>=3.0
+
+# Observability
+opentelemetry-sdk>=1.25
+opentelemetry-exporter-otlp>=1.25
+
+# Validation
+jsonschema>=4.22
+
+# HTTP server (catalog trigger endpoints)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+
+# Utilities
+python-dotenv>=1.0
+pydantic>=2.7
